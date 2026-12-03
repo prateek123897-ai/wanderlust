@@ -1,0 +1,237 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wanderlust | Explore The World</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+  <a href="#" class="logo">Wander<span>lust.</span></a>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#destinations">Destinations</a>
+    <a href="#packages">Packages</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <a href="#packages" class="nav-btn">Explore Now</a>
+</header>
+
+<section class="hero" id="home">
+  <div class="hero-content">
+    <p class="eyebrow">DISCOVER THE WORLD WITH US</p>
+    <h1>Explore The World,<br><span>Live Your Story.</span></h1>
+    <p class="hero-text">Discover beautiful destinations, unforgettable experiences and journeys worth remembering.</p>
+    <a href="#packages" class="primary-btn">Explore Packages →</a>
+  </div>
+  <div class="hero-bottom">YOUR JOURNEY BEGINS HERE</div>
+</section>
+
+<section class="section" id="destinations">
+  <div class="section-heading">
+    <p class="eyebrow">EXPLORE PLACES</p>
+    <h2>Popular Destinations</h2>
+    <p>Explore some of the world's most beautiful places.</p>
+  </div>
+
+  <div class="destination-grid">
+    <article class="destination-card">
+      <img src="https://images.unsplash.com/photo-1595815771614-ade9d652a65d?auto=format&fit=crop&w=800&q=85" alt="Kashmir">
+      <div><h3>Kashmir, India</h3><p>Paradise on Earth</p></div>
+    </article>
+    <article class="destination-card">
+      <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=800&q=85" alt="Mountains">
+      <div><h3>Manali, India</h3><p>Mountains & Adventure</p></div>
+    </article>
+    <article class="destination-card">
+      <img src="https://images.unsplash.com/photo-1518509562904-e7ef99cdcc86?auto=format&fit=crop&w=800&q=85" alt="Bali">
+      <div><h3>Bali, Indonesia</h3><p>Tropical Escape</p></div>
+    </article>
+    <article class="destination-card">
+      <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=800&q=85" alt="Paris">
+      <div><h3>Paris, France</h3><p>City of Romance</p></div>
+    </article>
+  </div>
+</section>
+
+<section class="section packages-section" id="packages">
+  <div class="section-heading">
+    <p class="eyebrow">CHOOSE YOUR NEXT ADVENTURE</p>
+    <h2>Exclusive Tour Packages</h2>
+    <p>Handpicked journeys for every kind of traveller.</p>
+  </div>
+
+  <div class="package-controls">
+    <div class="filters">
+      <button class="filter-btn active" data-filter="all">All Packages</button>
+      <button class="filter-btn" data-filter="india">India</button>
+      <button class="filter-btn" data-filter="international">International</button>
+    </div>
+    <input type="search" id="packageSearch" placeholder="Search destination...">
+  </div>
+
+  <div class="package-grid" id="packageGrid">
+
+    <article class="package-card" data-category="india" data-name="kashmir paradise">
+      <img src="https://images.unsplash.com/photo-1595815771614-ade9d652a65d?auto=format&fit=crop&w=900&q=85" alt="Kashmir Paradise">
+      <div class="package-info">
+        <span class="tag">INDIA</span>
+        <h3>Kashmir Paradise</h3>
+        <p>5 Days / 4 Nights</p>
+        <div class="package-bottom"><strong>₹18,999 <small>/ person</small></strong><button class="book-btn" data-package="Kashmir Paradise">Book Now</button></div>
+      </div>
+    </article>
+
+    <article class="package-card" data-category="india" data-name="manali escape">
+      <img src="https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?auto=format&fit=crop&w=900&q=85" alt="Manali">
+      <div class="package-info">
+        <span class="tag">INDIA</span>
+        <h3>Manali Escape</h3>
+        <p>4 Days / 3 Nights</p>
+        <div class="package-bottom"><strong>₹12,999 <small>/ person</small></strong><button class="book-btn" data-package="Manali Escape">Book Now</button></div>
+      </div>
+    </article>
+
+    <article class="package-card" data-category="india" data-name="royal rajasthan">
+      <img src="https://images.unsplash.com/photo-1599661046827-dacff0c0f09a?auto=format&fit=crop&w=900&q=85" alt="Rajasthan">
+      <div class="package-info">
+        <span class="tag">INDIA</span>
+        <h3>Royal Rajasthan</h3>
+        <p>3 Days / 2 Nights</p>
+        <div class="package-bottom"><strong>₹8,999 <small>/ person</small></strong><button class="book-btn" data-package="Royal Rajasthan">Book Now</button></div>
+      </div>
+    </article>
+
+    <article class="package-card" data-category="india" data-name="kerala escape">
+      <img src="https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?auto=format&fit=crop&w=900&q=85" alt="Kerala">
+      <div class="package-info">
+        <span class="tag">INDIA</span>
+        <h3>Kerala Escape</h3>
+        <p>6 Days / 5 Nights</p>
+        <div class="package-bottom"><strong>₹21,999 <small>/ person</small></strong><button class="book-btn" data-package="Kerala Escape">Book Now</button></div>
+      </div>
+    </article>
+
+    <article class="package-card" data-category="india" data-name="goa getaway">
+      <img src="https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?auto=format&fit=crop&w=900&q=85" alt="Goa">
+      <div class="package-info">
+        <span class="tag">INDIA</span>
+        <h3>Goa Getaway</h3>
+        <p>4 Days / 3 Nights</p>
+        <div class="package-bottom"><strong>₹10,999 <small>/ person</small></strong><button class="book-btn" data-package="Goa Getaway">Book Now</button></div>
+      </div>
+    </article>
+
+    <article class="package-card" data-category="india" data-name="rishikesh adventure">
+      <img src="https://images.unsplash.com/photo-1581793745862-99fde7fa73d2?auto=format&fit=crop&w=900&q=85" alt="Rishikesh">
+      <div class="package-info">
+        <span class="tag">INDIA</span>
+        <h3>Rishikesh Adventure</h3>
+        <p>3 Days / 2 Nights</p>
+        <div class="package-bottom"><strong>₹6,999 <small>/ person</small></strong><button class="book-btn" data-package="Rishikesh Adventure">Book Now</button></div>
+      </div>
+    </article>
+
+    <article class="package-card" data-category="international" data-name="maldives escape">
+      <img src="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?auto=format&fit=crop&w=900&q=85" alt="Maldives">
+      <div class="package-info">
+        <span class="tag">INTERNATIONAL</span>
+        <h3>Maldives Escape</h3>
+        <p>5 Days / 4 Nights</p>
+        <div class="package-bottom"><strong>₹49,999 <small>/ person</small></strong><button class="book-btn" data-package="Maldives Escape">Book Now</button></div>
+      </div>
+    </article>
+
+    <article class="package-card" data-category="international" data-name="paris discovery">
+      <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=900&q=85" alt="Paris">
+      <div class="package-info">
+        <span class="tag">INTERNATIONAL</span>
+        <h3>Paris Discovery</h3>
+        <p>6 Days / 5 Nights</p>
+        <div class="package-bottom"><strong>₹79,999 <small>/ person</small></strong><button class="book-btn" data-package="Paris Discovery">Book Now</button></div>
+      </div>
+    </article>
+
+    <article class="package-card" data-category="international" data-name="bali adventure">
+      <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=900&q=85" alt="Bali">
+      <div class="package-info">
+        <span class="tag">INTERNATIONAL</span>
+        <h3>Bali Adventure</h3>
+        <p>5 Days / 4 Nights</p>
+        <div class="package-bottom"><strong>₹39,999 <small>/ person</small></strong><button class="book-btn" data-package="Bali Adventure">Book Now</button></div>
+      </div>
+    </article>
+
+  </div>
+  <p class="no-results" id="noResults">No packages found. Try another search.</p>
+</section>
+
+<section class="about-section" id="about">
+  <div class="about-image"></div>
+  <div class="about-content">
+    <p class="eyebrow">WHY WANDERLUST</p>
+    <h2>Travel More.<br>Worry Less.</h2>
+    <p>We help you discover memorable destinations with carefully planned tour packages and experiences.</p>
+    <div class="features">
+      <p>✓ Carefully planned journeys</p>
+      <p>✓ Handpicked destinations</p>
+      <p>✓ Friendly travel assistance</p>
+      <p>✓ Experiences worth remembering</p>
+    </div>
+  </div>
+</section>
+
+<section class="section contact-section" id="contact">
+  <div class="section-heading">
+    <p class="eyebrow">LET'S PLAN YOUR TRIP</p>
+    <h2>Start Your Journey</h2>
+    <p>Share your details and our travel team can get in touch.</p>
+  </div>
+
+  <form id="bookingForm" class="contact-form">
+    <input type="text" id="name" placeholder="Your Name" required>
+    <input type="email" id="email" placeholder="Email Address" required>
+    <input type="tel" id="phone" placeholder="Phone Number" required>
+    <select id="selectedPackage" required>
+      <option value="">Select Package</option>
+      <option>Kashmir Paradise</option>
+      <option>Manali Escape</option>
+      <option>Royal Rajasthan</option>
+      <option>Kerala Escape</option>
+      <option>Goa Getaway</option>
+      <option>Rishikesh Adventure</option>
+      <option>Maldives Escape</option>
+      <option>Paris Discovery</option>
+      <option>Bali Adventure</option>
+    </select>
+    <input type="date" id="travelDate" required>
+    <input type="number" id="travellers" min="1" value="2" placeholder="Number of Travellers" required>
+    <textarea id="message" placeholder="Your message (optional)"></textarea>
+    <button type="submit" class="primary-btn">Submit Enquiry →</button>
+    <p id="formMessage"></p>
+  </form>
+</section>
+
+<footer>
+  <a href="#" class="logo">Wander<span>lust.</span></a>
+  <p>Explore the world. Create memories. Travel with Wanderlust.</p>
+  <p class="copyright">© 2026 Wanderlust Travel. College project demonstration.</p>
+</footer>
+<a class="whatsapp-float"
+   href="https://wa.me/7206530134"
+   target="_blank"
+   rel="noopener"
+   aria-label="Contact us on WhatsApp">
+   WhatsApp
+</a>
+<script src="script.js"></script>
+</body>
+</html>
+
+f
